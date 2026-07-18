@@ -103,28 +103,7 @@ http://localhost:5173
 ## 🌎 Supported Languages
 
 - Hindi 🇮🇳
-- Marathi 🇮🇳
-- French 🇫🇷
-- German 🇩🇪
-- Spanish 🇪🇸
-- Japanese 🇯🇵
-- Korean 🇰🇷
-- Russian 🇷🇺
-- Arabic 🇸🇦
-
----
-
-## 📸 Screenshots
-
-> Add screenshots of the application here.
-
-Example:
-
-```
-screenshots/
-│── home.png
-│── translation.png
-```
+- Bengali bn
 
 ---
 
@@ -164,9 +143,3 @@ screenshots/
 ## ⭐ Support
 
 If you found this project useful, consider giving it a **⭐ Star** on GitHub!
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
