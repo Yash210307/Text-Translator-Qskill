@@ -1,16 +1,172 @@
-# React + Vite
+# 🌍 Text Translator Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Text Translator Application** built with **React.js**, **Tailwind CSS**, and **RapidAPI**. This application allows users to translate English text into multiple languages with a clean and intuitive user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- 🌐 Translate English text into multiple languages
+- ⚡ Real-time translation using RapidAPI
+- 🎨 Responsive UI built with Tailwind CSS
+- 📋 Copy translated text with one click
+- 🗑️ Clear input and translated output
+- ⚛️ Built with React Functional Components and Hooks
+- 🔒 Secure API key management using `.env`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- Axios
+- RapidAPI
+- Vite
+
+---
+
+## 📂 Project Structure
+
+```
+translator-app/
+│── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   └── Translator.jsx
+│   ├── api.js
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── public/
+├── .env
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/text-translator.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd text-translator
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Install additional packages
+
+```bash
+npm install axios
+npm install tailwindcss @tailwindcss/vite
+```
+
+### 5. Add your RapidAPI Key
+
+Create a `.env` file in the project root.
+
+```env
+VITE_RAPID_API_KEY=YOUR_RAPID_API_KEY
+```
+
+---
+
+## ▶️ Run the Project
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🌎 Supported Languages
+
+- Hindi 🇮🇳
+- Marathi 🇮🇳
+- French 🇫🇷
+- German 🇩🇪
+- Spanish 🇪🇸
+- Japanese 🇯🇵
+- Korean 🇰🇷
+- Russian 🇷🇺
+- Arabic 🇸🇦
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots of the application here.
+
+Example:
+
+```
+screenshots/
+│── home.png
+│── translation.png
+```
+
+---
+
+## 🔮 Future Enhancements
+
+- 🌙 Dark Mode
+- 🔄 Swap Languages
+- 🎤 Voice Input
+- 🔊 Text-to-Speech
+- 📜 Translation History
+- ❤️ Favorite Translations
+- 🌍 Support for 100+ Languages
+
+---
+
+## 📚 What I Learned
+
+- React Functional Components
+- React Hooks (`useState`)
+- API Integration using Axios
+- Working with RapidAPI
+- Environment Variables
+- Responsive UI with Tailwind CSS
+- Component-Based Architecture
+
+---
+
+## 👨‍💻 Author
+
+**Yash Vinchurkar**
+
+- GitHub: https://github.com/Yash210307
+- LinkedIn: https://www.linkedin.com/in/yash-vinchurkar
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub!
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
